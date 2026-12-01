@@ -5,7 +5,7 @@ Official PyTorch implementation of **Graphene**, with classical, lightweight, an
 By **Seungki Hong** and **Taekwang Jang**<br>
 ETH AI Center, ETH Zurich
 
-[![arXiv](https://img.shields.io/badge/arXiv-2611.11139-215CAF?logo=arxiv)](https://arxiv.org/abs/2611.11139)
+[![arXiv:2611.11139v2](https://img.shields.io/badge/arXiv-2611.11139v2-215CAF?logo=arxiv)](https://arxiv.org/abs/2611.11139v2)
 [![Code](https://img.shields.io/badge/Code-GitHub-215CAF?logo=github)](https://github.com/skethz/Graphene)
 [![Pretrained Models](https://img.shields.io/badge/Pretrained_Models-7_checkpoints-215CAF)](https://github.com/skethz/Graphene/releases/tag/reference-checkpoints)
 [![Results](https://img.shields.io/badge/Results-Benchmarks-215CAF)](#results)
@@ -237,12 +237,13 @@ Both variants use signed, symmetric IRB couplings and stage-history attention. T
 
 ```bibtex
 @misc{hong2026graphene,
-  title={Graphene: A Lightweight Transformer with Ising Mean-Field Refinement for Image Super-Resolution},
+  title={{Graphene}: A Lightweight Transformer with {Ising} Mean-Field Refinement for Image Super-Resolution},
   author={Hong, Seungki and Jang, Taekwang},
   year={2026},
-  eprint={2611.11139},
+  eprint={2611.11139v2},
   archivePrefix={arXiv},
   primaryClass={cs.CV},
-  url={https://arxiv.org/abs/2611.11139}
+  doi={10.48550/arXiv.2611.11139},
+  url={https://arxiv.org/abs/2611.11139v2}
 }
 ```
